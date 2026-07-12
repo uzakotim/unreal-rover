@@ -1,12 +1,9 @@
 services:
   ros2:
-    image: osrf/ros:humble-desktop
-    container_name: autonomous_rover_ros2
-
+    image: ros:humble
+    platform: linux/arm64
     stdin_open: true
     tty: true
-
     volumes:
-      - ./workspace:/root/ws
-
+      - ../workspace:/root/ws
     working_dir: /root/ws
